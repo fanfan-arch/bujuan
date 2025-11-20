@@ -1,0 +1,9 @@
+{
+  "name": "BuJuan - Anti-Rat Race Social",
+  "description": "A community for self-definition, authentic connection, and AI-driven personal growth.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
